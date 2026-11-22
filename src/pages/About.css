@@ -1,0 +1,174 @@
+/* ---------- Topo ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 4.5rem);
+  align-items: center;
+  padding-bottom: clamp(4rem, 9vw, 6.5rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-name {
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  max-width: 13ch;
+}
+
+.hero-intro {
+  margin-top: 1.25rem;
+  max-width: 46ch;
+  font-size: clamp(1.1rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 2rem 0 1.75rem;
+}
+
+/* Card "No momento" */
+.now {
+  padding: 1.5rem 1.6rem 0.5rem;
+}
+
+.now-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  margin-bottom: 0.5rem;
+}
+
+.now-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ok);
+}
+
+.now-row {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 0.75rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.now-row dt {
+  color: var(--muted);
+}
+
+.now-row dd {
+  font-weight: 500;
+}
+
+/* ---------- Seções ---------- */
+.section-title {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  letter-spacing: -0.025em;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(4rem, 9vw, 6.5rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.about-body {
+  display: grid;
+  gap: 2rem;
+}
+
+.about-p {
+  max-width: 62ch;
+  color: #2f333c;
+}
+
+.about-p + .about-p {
+  margin-top: 1rem;
+}
+
+.facts {
+  border-top: 1px solid var(--line);
+}
+
+.fact {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.fact dt {
+  color: var(--muted);
+}
+
+.fact dd {
+  font-weight: 500;
+}
+
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-top: clamp(4rem, 9vw, 6.5rem);
+}
+
+.stack-head p {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  max-width: 28ch;
+}
+
+.stack-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-content: start;
+}
+
+.stack-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  font-size: 0.97rem;
+  font-weight: 500;
+}
+
+.stack-item svg {
+  font-size: 1.15rem;
+  color: var(--blue);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 860px) {
+  .hero,
+  .about,
+  .stack {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .fact,
+  .now-row {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}

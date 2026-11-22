@@ -1,0 +1,183 @@
+/* Linha do tempo: linha vertical à esquerda, um ponto por projeto */
+.timeline {
+  list-style: none;
+  position: relative;
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 4rem);
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0;
+  left: 5px;
+  width: 2px;
+  background: var(--line);
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 0.45rem;
+  left: calc(-2rem + 1px);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--blue);
+}
+
+.timeline-date {
+  display: block;
+  margin-bottom: 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* ---------- Card do projeto ---------- */
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.25rem);
+  padding: clamp(1rem, 2vw, 1.25rem);
+}
+
+.project-media {
+  display: grid;
+  gap: 0.6rem;
+  align-content: start;
+}
+
+.project-shot {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  cursor: zoom-in;
+}
+
+.project-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.project-shot.is-contain {
+  background: #fff;
+}
+
+.project-shot.is-contain img {
+  object-fit: contain;
+  object-position: center;
+  padding: 0.75rem;
+}
+
+.project-thumbs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.thumb {
+  width: 72px;
+  height: 52px;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: #fff;
+  opacity: 0.6;
+  transition: opacity 0.2s, border-color 0.2s;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb:hover,
+.thumb.is-active {
+  opacity: 1;
+  border-color: var(--blue);
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.5rem 0.5rem 0.5rem 0;
+}
+
+.project-status {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--blue);
+}
+
+.project-body h2 {
+  margin: 0.3rem 0 0.7rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.55rem);
+}
+
+.project-desc {
+  color: var(--muted);
+}
+
+.project-body h3 {
+  margin: 1.3rem 0 0.5rem;
+  font-size: 0.97rem;
+  letter-spacing: 0;
+}
+
+.project-highlights {
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.3rem;
+  color: #2f333c;
+  font-size: 0.97rem;
+}
+
+.project-highlights li::marker {
+  color: var(--blue);
+}
+
+.project-tech {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1.3rem 0 1.5rem;
+}
+
+.project-repo {
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .project {
+    grid-template-columns: 1fr;
+  }
+
+  .project-body {
+    padding: 0.25rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .timeline {
+    padding-left: 1.5rem;
+  }
+
+  .timeline-dot {
+    left: calc(-1.5rem + 1px);
+  }
+}
