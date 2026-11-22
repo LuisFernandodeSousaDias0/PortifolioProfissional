@@ -26,8 +26,8 @@ Website de portfólio profissional desenvolvido na disciplina **Desenvolvimento 
 ---
 
 ## 🔗 Links Úteis
-- 🌐 **Site publicado:** [COLE AQUI O LINK DA VERCEL](https://vercel.com)
-- 💻 **Repositório:** https://github.com/LuisFernandodeSousaDias0
+- 🌐 **Site publicado:** https://luisfernandodias-portifolio.vercel.app/
+- 💻 **Repositório:** https://github.com/LuisFernandodeSousaDias0/PortifolioProfissional
 
 ---
 
@@ -121,12 +121,12 @@ VITE_EMAILJS_TEMPLATE_ID=seu_template_id
 VITE_EMAILJS_PUBLIC_KEY=sua_public_key
 ```
 
-> O template do EmailJS deve usar as variáveis `{{from_name}}`, `{{from_email}}` e `{{message}}`.
+> O template do EmailJS deve usar as variáveis `{{from_name}}`, `{{from_email}}`, `{{message}}` e, no campo *Reply To*, `{{reply_to}}`.
 
 ### Instalação de Dependências
 ```bash
-git clone https://github.com/LuisFernandodeSousaDias0/<nome-do-repositorio>.git
-cd <nome-do-repositorio>
+git clone https://github.com/LuisFernandodeSousaDias0/PortifolioProfissional.git
+cd PortifolioProfissional
 npm install
 ```
 
@@ -193,6 +193,7 @@ O arquivo `vercel.json` redireciona todas as rotas para `index.html`, para que a
 
 ## 🎬 Demonstração
 ![Página inicial](public/projects/portfolio.png)
+
 | Página | Descrição |
 |---|---|
 | Sobre Mim | Apresentação bilíngue, formação, interesses e tecnologias |
