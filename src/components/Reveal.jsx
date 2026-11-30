@@ -1,10 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion } from 'motion/react'
 
-// Faz o conteúdo aparecer suavemente quando chega na tela (uma vez só).
-// Em vez de depender só do "whileInView", checa a posição a cada rolagem:
-// se o elemento já está na tela OU já passou dela (rolagem muito rápida, link
-// para o fim da página...), ele é mostrado. Assim nada fica invisível.
 export default function Reveal({ children, delay = 0, as = 'div', className, ...rest }) {
   const ref = useRef(null)
   const [visible, setVisible] = useState(false)
@@ -26,7 +22,7 @@ export default function Reveal({ children, delay = 0, as = 'div', className, ...
 
     window.addEventListener('scroll', check, { passive: true })
     window.addEventListener('resize', check)
-    const frame = requestAnimationFrame(check) // confere logo na primeira renderização
+    const frame = requestAnimationFrame(check)
     return () => {
       cancelAnimationFrame(frame)
       cleanup()

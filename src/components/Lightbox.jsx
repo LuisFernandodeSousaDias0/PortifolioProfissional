@@ -4,12 +4,10 @@ import { motion } from 'motion/react'
 import { HiX } from 'react-icons/hi'
 import './Lightbox.css'
 
-// Imagem ampliada em tela cheia. Fecha com ESC, clicando fora ou no X.
 export default function Lightbox({ image, alt, onClose, closeLabel }) {
   useEffect(() => {
     const onKey = (e) => e.key === 'Escape' && onClose()
     window.addEventListener('keydown', onKey)
-    // trava a rolagem da página enquanto a imagem está aberta
     const previous = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     return () => {

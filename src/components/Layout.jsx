@@ -4,9 +4,6 @@ import { AnimatePresence, motion } from 'motion/react'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
 
-// Layout principal: cabeçalho, conteúdo (página atual) e rodapé.
-// A troca de página tem um fade curto. A rolagem volta ao topo só DEPOIS que a
-// página antiga terminou de sair (onExitComplete), assim a tela não "pula".
 export default function Layout() {
   const location = useLocation()
   const outlet = useOutlet()

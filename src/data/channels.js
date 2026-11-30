@@ -2,7 +2,6 @@ import { FaGithub, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa'
 import { HiOutlineMail } from 'react-icons/hi'
 import profile from './profile.js'
 
-// Lista de canais de contato. Só aparecem os que estiverem preenchidos em data/profile.js.
 export function getChannels() {
   return [
     { key: 'email', label: 'E-mail', href: `mailto:${profile.email}`, icon: HiOutlineMail, handle: profile.email },

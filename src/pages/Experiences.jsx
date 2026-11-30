@@ -4,7 +4,6 @@ import localize from '../data/localize.js'
 import Reveal from '../components/Reveal.jsx'
 import './Experiences.css'
 
-// Página "Experiências": instituição, cargo/atividade, período e descrição de cada item.
 export default function Experiences() {
   const { t, lang } = useLanguage()
 

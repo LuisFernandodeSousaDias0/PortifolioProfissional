@@ -44,7 +44,6 @@
   color: var(--ink);
 }
 
-/* Página atual: texto escuro e sublinhado azul */
 .nav-link.active {
   color: var(--ink);
 }

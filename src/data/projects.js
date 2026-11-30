@@ -1,7 +1,3 @@
-// Projetos da linha do tempo. A ordem aqui não importa: a página ordena pela data
-// (do mais antigo para o mais recente).
-// Imagens ficam em public/projects/. "fit: 'contain'" mostra a imagem inteira
-// (bom para diagramas); "cover" preenche o espaço (bom para prints de tela).
 const projects = [
   {
     id: 'catalogo-api',

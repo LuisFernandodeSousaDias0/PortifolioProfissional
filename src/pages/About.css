@@ -1,4 +1,3 @@
-/* ---------- Topo ---------- */
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
@@ -31,7 +30,6 @@
   margin: 2rem 0 1.75rem;
 }
 
-/* Card "No momento" */
 .now {
   padding: 1.5rem 1.6rem 0.5rem;
 }
@@ -70,7 +68,6 @@
   font-weight: 500;
 }
 
-/* ---------- Seções ---------- */
 .section-title {
   font-size: clamp(1.6rem, 3vw, 2rem);
   letter-spacing: -0.025em;
@@ -156,7 +153,6 @@
   color: var(--blue);
 }
 
-/* ---------- Responsivo ---------- */
 @media (max-width: 860px) {
   .hero,
   .about,

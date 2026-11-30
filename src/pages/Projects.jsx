@@ -8,7 +8,6 @@ import Reveal from '../components/Reveal.jsx'
 import Lightbox from '../components/Lightbox.jsx'
 import './Projects.css'
 
-// '2026-11-16' -> 'Novembro de 2026' / 'November 2026'
 function formatDate(date, lang) {
   const [year, month] = date.split('-').map(Number)
   const text = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-BR' : 'en-US', {
@@ -18,9 +17,6 @@ function formatDate(date, lang) {
   return text.charAt(0).toUpperCase() + text.slice(1)
 }
 
-// Página "Projetos": linha do tempo dinâmica.
-// Os projetos vêm de data/projects.js, são ordenados por data com .sort()
-// (do mais antigo para o mais recente) e renderizados com .map().
 export default function Projects() {
   const { t, lang } = useLanguage()
   const sorted = [...projects].sort((a, b) => a.date.localeCompare(b.date))

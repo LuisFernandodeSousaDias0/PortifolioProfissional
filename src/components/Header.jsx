@@ -5,10 +5,6 @@ import { HiMenu, HiX } from 'react-icons/hi'
 import { useLanguage } from '../context/LanguageContext.js'
 import './Header.css'
 
-// Cabeçalho fixo com o menu de navegação.
-// - Ganha uma borda quando a página é rolada (para separar do conteúdo)
-// - A página atual fica sublinhada
-// - No celular, os links aparecem num painel abaixo do cabeçalho
 export default function Header() {
   const { t, lang, setLang } = useLanguage()
   const [open, setOpen] = useState(false)

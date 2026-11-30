@@ -1,5 +1,3 @@
-// Todos os textos fixos da interface, em português (pt) e inglês (en).
-// Uso nos componentes: const { t } = useLanguage(); t.nav.about
 const translations = {
   pt: {
     nav: { about: 'Sobre mim', projects: 'Projetos', experiences: 'Experiências', contact: 'Contato' },

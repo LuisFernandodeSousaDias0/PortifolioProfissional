@@ -7,7 +7,6 @@ import { getChannels } from '../data/channels.js'
 import profile from '../data/profile.js'
 import './Contact.css'
 
-// Chaves do EmailJS lidas do arquivo .env (nunca ficam escritas no código)
 const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID
 const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
 const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
@@ -15,8 +14,6 @@ const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const initialForm = { name: '', email: '', message: '' }
 
-// Validação: devolve a CHAVE de cada erro (ex.: 'emailInvalid').
-// O texto vem da tradução na hora de mostrar, então muda junto com o idioma.
 function validate(form) {
   const errors = {}
   if (!form.name.trim()) errors.name = 'nameRequired'
@@ -26,7 +23,6 @@ function validate(form) {
   return errors
 }
 
-// Página "Contato": canais diretos + formulário que envia e-mail pelo EmailJS
 export default function Contact() {
   const { t } = useLanguage()
   const c = t.contact
@@ -34,20 +30,18 @@ export default function Contact() {
   const [form, setForm] = useState(initialForm)
   const [errors, setErrors] = useState({})
   const [touched, setTouched] = useState({})
-  const [status, setStatus] = useState('idle') // idle | sending | success | error
+  const [status, setStatus] = useState('idle')
   const [copied, setCopied] = useState(false)
 
   function handleChange(e) {
     const { name, value } = e.target
     const next = { ...form, [name]: value }
     setForm(next)
-    // depois que o campo foi visitado, revalida enquanto a pessoa digita
     if (touched[name]) setErrors(validate(next))
   }
 
   function handleBlur(e) {
     const { name, value } = e.target
-    // só marca como visitado se a pessoa escreveu algo (evita erro ao só passar pelo campo)
     if (!value.trim() && !touched[name]) return
     setTouched((prev) => ({ ...prev, [name]: true }))
     setErrors(validate(form))
@@ -69,7 +63,6 @@ export default function Contact() {
       if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
         throw new Error('Chaves do EmailJS não configuradas no .env')
       }
-      // from_name, from_email e message precisam ter os mesmos nomes do template no EmailJS
       await emailjs.send(
         SERVICE_ID,
         TEMPLATE_ID,

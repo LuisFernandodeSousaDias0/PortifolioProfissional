@@ -2,8 +2,6 @@ import { useEffect, useState } from 'react'
 import { LanguageContext } from './LanguageContext.js'
 import translations from '../data/translations.js'
 
-// Guarda o idioma em um useState e salva no localStorage
-// para o site lembrar a escolha do visitante.
 export default function LanguageProvider({ children }) {
   const [lang, setLang] = useState(() => {
     try {
@@ -18,13 +16,12 @@ export default function LanguageProvider({ children }) {
     try {
       localStorage.setItem('lang', lang)
     } catch {
-      /* localStorage indisponível: apenas ignora */
+      return
     }
   }, [lang])
 
   const toggleLang = () => setLang((prev) => (prev === 'pt' ? 'en' : 'pt'))
 
-  // t = textos da interface no idioma atual
   const value = { lang, setLang, toggleLang, t: translations[lang] }
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>

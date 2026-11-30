@@ -21,13 +21,11 @@ const stack = [
   { name: 'GitHub', icon: FaGithub },
 ]
 
-// Entrada da página inicial: os blocos aparecem em sequência, uma única vez.
 const intro = {
   hidden: { opacity: 0, y: 14 },
   show: (i) => ({ opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.05 + i * 0.08, ease: [0.25, 0.1, 0.25, 1] } }),
 }
 
-// Página "Sobre mim": apresentação em PT e EN (troca pelo seletor do menu)
 export default function About() {
   const { t } = useLanguage()
   const a = t.about

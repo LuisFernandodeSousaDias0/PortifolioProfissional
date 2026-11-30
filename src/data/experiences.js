@@ -1,5 +1,3 @@
-// Experiências (acadêmicas, profissionais, eventos, open source...).
-// Cada item: instituição, cargo/atividade, período e descrição em PT e EN.
 const experiences = [
   {
     id: 'puc',

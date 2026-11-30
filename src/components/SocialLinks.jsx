@@ -1,7 +1,6 @@
 import { getChannels } from '../data/channels.js'
 import './SocialLinks.css'
 
-// Ícones clicáveis de contato. Só aparecem os canais preenchidos em data/profile.js.
 export default function SocialLinks() {
   return (
     <ul className="social">

@@ -1,17 +1,13 @@
-/* =========================================================
-   Paleta "Papel e azul-tinta"
-   60% papel (fundo) · 30% branco e tinta (cards e texto) · 10% azul (ações)
-   ========================================================= */
 :root {
-  --paper: #f6f5f1;      /* fundo */
-  --white: #ffffff;      /* cards */
-  --ink: #15171c;        /* texto principal */
-  --muted: #5b606b;      /* texto secundário */
-  --line: #e3e1da;       /* bordas */
+  --paper: #f6f5f1;
+  --white: #ffffff;
+  --ink: #15171c;
+  --muted: #5b606b;
+  --line: #e3e1da;
   --line-strong: #cfccc3;
-  --blue: #2346c7;       /* cor de destaque: botões e links */
+  --blue: #2346c7;
   --blue-dark: #1a379f;
-  --blue-soft: #e9edfa;  /* fundo de etiquetas */
+  --blue-soft: #e9edfa;
   --ok: #1f7a4d;
   --danger: #b42318;
 
@@ -110,7 +106,6 @@ h3 {
   top: 1rem;
 }
 
-/* ---------- Cabeçalho das páginas ---------- */
 .page-head {
   max-width: 640px;
   margin-bottom: clamp(2.5rem, 6vw, 4rem);
@@ -127,7 +122,6 @@ h3 {
   color: var(--muted);
 }
 
-/* ---------- Botões ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -166,7 +160,6 @@ h3 {
   cursor: progress;
 }
 
-/* Link de texto com sublinhado */
 .text-link {
   color: var(--blue);
   text-decoration: underline;
@@ -178,7 +171,6 @@ h3 {
   text-decoration-thickness: 2px;
 }
 
-/* ---------- Etiquetas de tecnologia ---------- */
 .tag {
   display: inline-block;
   padding: 0.2rem 0.65rem;

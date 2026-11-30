@@ -5,8 +5,6 @@ import Projects from './pages/Projects.jsx'
 import Experiences from './pages/Experiences.jsx'
 import Contact from './pages/Contact.jsx'
 
-// Rotas do site. O Layout (header + footer) envolve todas as páginas,
-// e o <Outlet /> dentro dele mostra a página da rota atual.
 export default function App() {
   return (
     <Routes>
